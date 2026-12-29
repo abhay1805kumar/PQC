@@ -13,6 +13,7 @@ void run_metrics_server();
 #include <chrono>
 #include <iostream>
 #include <string>
+#include <stdexcept>
 #include <thread>
 
 
