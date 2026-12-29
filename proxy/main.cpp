@@ -15,6 +15,9 @@ void run_metrics_server();
 #include <string>
 #include <thread>
 
+ERR_print_errors_fp(stderr);
+throw std::runtime_error("X25519MLKEM768 setup failed");
+
 namespace asio  = boost::asio;
 namespace beast = boost::beast;
 namespace http  = beast::http;
