@@ -469,6 +469,7 @@ int main()
             acceptor.accept(
                 socket
             );
+            socket.set_option(tcp::no_delay(true));
 
             std::cout
                 << "[TCP] New client connection"
